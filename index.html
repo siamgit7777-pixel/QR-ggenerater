@@ -13,15 +13,25 @@
     >
       <p class="text-xl font-bold">Enter your text or URL</p>
       <input
-        class="border-1 rounded-md p-2 mt-2 font-bold"
+        id="qrText"
+        class="border-1 rounded-md p-2 mt-2 font-medium focus:outline-none focus:ring-2 focus:ring-blue-500"
         type="text"
         placeholder="Text or URL"
       />
+      <div
+        id="imgBox"
+        class="w-52 rounded-md max-h-0 overflow-hidden transition-all duration-300 mx-auto mt-4"
+      >
+        <img id="qrImage" class="w-full p-3" src="" alt="" />
+      </div>
       <button
+        onclick="generateQR()"
         class="mt-4 px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600 font-bold cursor-pointer"
       >
         Generate QR Code
       </button>
     </div>
+
+    <script src="script.js"></script>
   </body>
 </html>
